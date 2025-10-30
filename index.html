@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Performance Analysis</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+<h1>📊 Student Performance Data Analysis</h1>
+</header>
+
+
+<section class="upload-section">
+<h2>Upload CSV File</h2>
+<input type="file" id="csvFile" accept=".csv">
+<button id="loadSample">Load Sample Data</button>
+</section>
+
+
+<section id="stats">
+<h2>Insights</h2>
+<div id="insight"></div>
+</section>
+
+
+<section class="chart-container">
+<h2>Performance Charts</h2>
+<canvas id="avgChart"></canvas>
+<canvas id="genderChart"></canvas>
+</section>
+
+
+<section>
+<h2>Student Data Table</h2>
+<table id="dataTable">
+<thead>
+<tr>
+<th>Name</th>
+<th>Gender</th>
+<th>Math</th>
+<th>Reading</th>
+<th>Writing</th>
+<th>Average</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</section>
+
+
+<footer>
+<button id="downloadCSV">Download Processed Data</button>
+</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
